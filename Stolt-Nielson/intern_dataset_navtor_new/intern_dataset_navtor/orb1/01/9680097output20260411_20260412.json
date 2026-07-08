@@ -1,0 +1,53 @@
+[
+    {
+        "id": "c02b2c47-3c5f-4bc1-8d5a-85985d9e123c",
+        "shipName": "STOLT INTEGRITY",
+        "groupName": "EQUIPMENT",
+        "shipId": "10eb688e-3940-480f-bfbf-47ed21b38dae",
+        "firstName": "Oleksandr",
+        "lastName": "Trubchaninov",
+        "createdDateUTC": "4/11/2026 4:29:19 AM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "I",
+        "entryDateTimeUtc": "4/11/2026 4:28:00 AM",
+        "userid": "34b16282-ad2e-4589-b793-da65c35c4b2b",
+        "activityRecordBookID": "c02b2c47-3c5f-4bc1-8d5a-85985d9e123c",
+        "activityId": "df380bfe-84d1-46f5-9f3c-224f8ce312c2",
+        "activityName": "Sealing/Removing Seal of overboard Valve",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "c02b2c47-3c5f-4bc1-8d5a-85985d9e123c",
+                "variableName": "Date",
+                "variableValue": "11-Apr-2026 13:28::+09:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Start Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "c02b2c47-3c5f-4bc1-8d5a-85985d9e123c",
+                "variableName": "StateConditionOfOverboardValve",
+                "variableValue": "1WV133  FROM 5 PPM BILGE WATER SEPARATOR UNIT WAS CLOSED, LOCKED, SEALED. SEAL # 174635",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "State Condition Of Overboard Valve  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

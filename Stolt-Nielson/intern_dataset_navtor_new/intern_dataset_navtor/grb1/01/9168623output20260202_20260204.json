@@ -1,0 +1,79 @@
+[
+    {
+        "id": "2adbd467-ecef-48f8-aaef-032a7141119c",
+        "shipName": "STOLT SURF",
+        "groupName": "LOADING",
+        "shipId": "2f10cd0a-d114-4c7e-a02d-ead2f76978a4",
+        "firstName": "Vladimir",
+        "lastName": "Ermakov",
+        "createdDateUTC": "2/2/2026 10:35:54 AM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "A",
+        "entryDateTimeUtc": "2/2/2026 6:00:00 AM",
+        "userid": "f5288c83-1420-4922-a8a7-01c588e9a3b7",
+        "activityRecordBookID": "2adbd467-ecef-48f8-aaef-032a7141119c",
+        "activityId": "3d64a412-5d8a-45b0-80ab-e9234472be0c",
+        "activityName": "Loading of Cargo",
+        "azureReportingDate": "2/3/2026 12:32:04 AM",
+        "activityData": [
+            {
+                "id": "2adbd467-ecef-48f8-aaef-032a7141119c",
+                "variableName": "ChemicalName",
+                "variableValue": "1-Dodecene, MARPOL Cat. Y",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Name Of Cargo and Category  :",
+                "sourceStorage": null,
+                "destinationStorage": null
+            },
+            {
+                "id": "2adbd467-ecef-48f8-aaef-032a7141119c",
+                "variableName": "PlaceNamePort",
+                "variableValue": "Anchorage N4, JP YOK , Yokohama",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Place or name of port  :",
+                "sourceStorage": null,
+                "destinationStorage": null
+            },
+            {
+                "id": "2adbd467-ecef-48f8-aaef-032a7141119c",
+                "variableName": "Date",
+                "variableValue": "02-Feb-2026 15:00::+09:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Completion Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null
+            },
+            {
+                "id": "2adbd467-ecef-48f8-aaef-032a7141119c",
+                "variableName": "DestinationTankName",
+                "variableValue": "NR.10 CARGO TANK (C)",
+                "sourceShipElementId": null,
+                "destinationShipElementId": "1340c963-2611-47c8-8b72-627c07577d2c",
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Destination   :",
+                "sourceStorage": null,
+                "destinationStorage": null
+            }
+        ]
+    }
+]

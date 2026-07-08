@@ -1,0 +1,38 @@
+[
+    {
+        "id": "e0abacdc-87f4-44a3-96d1-0a7a7c26930a",
+        "shipName": "STOLT CREATIVITY",
+        "groupName": "CONDITION OF ODMCS",
+        "shipId": "fc84fc68-ad96-4f76-a607-c897f2294f07",
+        "firstName": "Didzis",
+        "lastName": "Silionenko",
+        "createdDateUTC": "5/3/2026 4:49:44 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "O",
+        "entryDateTimeUtc": "5/3/2026 4:45:00 PM",
+        "userid": "aa987d72-64f5-48d8-b6ef-550cee05ee89",
+        "activityRecordBookID": "e0abacdc-87f4-44a3-96d1-0a7a7c26930a",
+        "activityId": "b0444fab-fb9f-4df7-a662-219cf82ec973",
+        "activityName": "ROUTINE ODMCS TEST",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "e0abacdc-87f4-44a3-96d1-0a7a7c26930a",
+                "variableName": "Date",
+                "variableValue": "03-May-2026 11:45::-05:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Date and time when monthly self test completed  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

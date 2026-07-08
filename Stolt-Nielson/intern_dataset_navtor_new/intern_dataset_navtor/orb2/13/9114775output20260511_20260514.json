@@ -1,0 +1,38 @@
+[
+    {
+        "id": "b4364aba-2583-46fc-9782-0e04aeaa1d17",
+        "shipName": "STOLT JAEGER",
+        "groupName": "CONDITION OF ODMCS",
+        "shipId": "3583cdaf-6218-4867-841b-7d70c12b2e4a",
+        "firstName": "Mykola",
+        "lastName": "Kryvoruchko",
+        "createdDateUTC": "5/13/2026 2:47:46 AM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "O",
+        "entryDateTimeUtc": "5/6/2026 5:24:00 AM",
+        "userid": "50b714dd-f9f1-41fc-9eb6-414b6132389b",
+        "activityRecordBookID": "b4364aba-2583-46fc-9782-0e04aeaa1d17",
+        "activityId": "b0444fab-fb9f-4df7-a662-219cf82ec973",
+        "activityName": "ROUTINE ODMCS TEST",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "b4364aba-2583-46fc-9782-0e04aeaa1d17",
+                "variableName": "Date",
+                "variableValue": "06-May-2026 07:24::+02:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Date and time when monthly self test completed  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

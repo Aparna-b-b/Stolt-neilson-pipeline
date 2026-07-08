@@ -1,0 +1,68 @@
+[
+    {
+        "id": "f2e46a25-4b8d-4ed1-bf0e-d5ff9bd44cd6",
+        "shipName": "STOLT SPAN",
+        "groupName": "ADDITIONAL OPERATIONAL PROCEDURES",
+        "shipId": "4fad5918-b1ea-4355-83f0-d79a0605b390",
+        "firstName": "Maksims",
+        "lastName": "Jemeljanovs",
+        "createdDateUTC": "6/21/2026 9:32:58 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "K",
+        "entryDateTimeUtc": "6/19/2026 11:45:00 PM",
+        "userid": "306509f4-d087-4a5f-8d87-4e3dddaaf47e",
+        "activityRecordBookID": "f2e46a25-4b8d-4ed1-bf0e-d5ff9bd44cd6",
+        "activityId": "f2cba387-ad17-4dfe-9b47-d28699760aa0",
+        "activityName": "Additional operational Procedures",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "f2e46a25-4b8d-4ed1-bf0e-d5ff9bd44cd6",
+                "variableName": "Date",
+                "variableValue": "19-Jun-2026 18:45::-05:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Start Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "f2e46a25-4b8d-4ed1-bf0e-d5ff9bd44cd6",
+                "variableName": "MiscellaneousFreeText",
+                "variableValue": "The cargo samples from Voy. 181,182 and 183 (total - 40 liters) have been disposed of during cargo tank cleaning operations",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Reason For Failure Or Details  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "f2e46a25-4b8d-4ed1-bf0e-d5ff9bd44cd6",
+                "variableName": "ReceiptNo",
+                "variableValue": null,
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Attachment (If Any) :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

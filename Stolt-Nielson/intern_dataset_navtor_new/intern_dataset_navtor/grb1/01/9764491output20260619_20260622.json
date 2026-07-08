@@ -1,0 +1,83 @@
+[
+    {
+        "id": "8ce61605-d86f-4334-9f1c-a911b30b89c3",
+        "shipName": "STOLT MAPLE",
+        "groupName": "DISCHARGE",
+        "shipId": "d6b485d7-8483-4b67-a261-80d5be5ef093",
+        "firstName": "Edgars",
+        "lastName": "Borovskis",
+        "createdDateUTC": "6/19/2026 12:48:43 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "A",
+        "entryDateTimeUtc": "6/19/2026 12:00:00 PM",
+        "userid": "c529601a-cb9b-4cf6-b8a0-20661754e710",
+        "activityRecordBookID": "8ce61605-d86f-4334-9f1c-a911b30b89c3",
+        "activityId": "c6363c3c-43b3-4094-86a3-77fce4f9de4c",
+        "activityName": "Discharged to Shore",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "8ce61605-d86f-4334-9f1c-a911b30b89c3",
+                "variableName": "GrbQuantityInStorage",
+                "variableValue": "0.07",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": "a6e16b57-e55a-4b1f-82d6-d29ba744494f",
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": null,
+                "sourceStorage": "Garbage room(C)",
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "8ce61605-d86f-4334-9f1c-a911b30b89c3",
+                "variableName": "Remark(Domestic wastes)",
+                "variableValue": "2 boxes with expired medicines as per GLF and attached list handed over to the agent for disposal",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": null,
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "8ce61605-d86f-4334-9f1c-a911b30b89c3",
+                "variableName": "GrbDate",
+                "variableValue": "19-Jun-2026 14:00::+02:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Date and Time",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "8ce61605-d86f-4334-9f1c-a911b30b89c3",
+                "variableName": "GrbPlaceNamePort",
+                "variableValue": "BE ANR , Antwerpen",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Place or name of port  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

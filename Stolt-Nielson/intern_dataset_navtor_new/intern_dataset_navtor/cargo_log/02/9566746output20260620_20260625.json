@@ -1,0 +1,68 @@
+[
+    {
+        "id": "a345cbce-ba76-47f9-a32d-b4fc3a67ee52",
+        "shipName": "STOLT REDSHANK",
+        "groupName": "ADDITIONAL OPERATIONAL PROCEDURES",
+        "shipId": "3237a853-8dbc-472a-bef5-2093604b6286",
+        "firstName": "John Federick",
+        "lastName": "Caballero",
+        "createdDateUTC": "6/23/2026 12:33:45 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "K",
+        "entryDateTimeUtc": "6/23/2026 11:45:00 AM",
+        "userid": "f6f1741b-1f4f-4337-ba18-5abf8cbb61c3",
+        "activityRecordBookID": "a345cbce-ba76-47f9-a32d-b4fc3a67ee52",
+        "activityId": "f2cba387-ad17-4dfe-9b47-d28699760aa0",
+        "activityName": "Additional operational Procedures",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "a345cbce-ba76-47f9-a32d-b4fc3a67ee52",
+                "variableName": "ReceiptNo",
+                "variableValue": "GV632D",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Attachment (If Any) :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "a345cbce-ba76-47f9-a32d-b4fc3a67ee52",
+                "variableName": "MiscellaneousFreeText",
+                "variableValue": "Cargo sample on Voyage 630-632 disposed via garbage barge.",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Reason For Failure Or Details  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "a345cbce-ba76-47f9-a32d-b4fc3a67ee52",
+                "variableName": "Date",
+                "variableValue": "23-Jun-2026 13:45::+02:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Start Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

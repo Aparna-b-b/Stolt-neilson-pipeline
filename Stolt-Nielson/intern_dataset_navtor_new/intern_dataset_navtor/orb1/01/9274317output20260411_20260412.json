@@ -1,0 +1,68 @@
+[
+    {
+        "id": "9a1c11db-0f6a-4385-a207-fa7e42adaac2",
+        "shipName": "STOLT VIRTUE",
+        "groupName": "Miscellaneous",
+        "shipId": "3f4e6a3a-a69c-4bb6-9e9a-7560ab5db8dc",
+        "firstName": "DENIS",
+        "lastName": "VERESHCHAGIN",
+        "createdDateUTC": "4/11/2026 1:47:58 AM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "I",
+        "entryDateTimeUtc": "4/11/2026 1:43:00 AM",
+        "userid": "ecb5c0b2-e394-4fbf-80b8-4996f8c55f15",
+        "activityRecordBookID": "9a1c11db-0f6a-4385-a207-fa7e42adaac2",
+        "activityId": "1d10661d-abf2-4264-9743-f255801e2334",
+        "activityName": "Miscellaneous (AE)",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "9a1c11db-0f6a-4385-a207-fa7e42adaac2",
+                "variableName": "MiscellaneousFreeText",
+                "variableValue": "OWS 15 PPM alarm and 3-way valve were tested without remarks",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Details  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "9a1c11db-0f6a-4385-a207-fa7e42adaac2",
+                "variableName": "Date",
+                "variableValue": "11-Apr-2026 10:43::+09:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Start Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "9a1c11db-0f6a-4385-a207-fa7e42adaac2",
+                "variableName": "NameOfReceiverBarge",
+                "variableValue": null,
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Attachment (If Any) :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "id": "d0faecd9-8f0e-43d1-b018-95947e0e379b",
+        "shipName": "STOLT LOYALTY",
+        "groupName": "Miscellaneous",
+        "shipId": "2dcae190-1d4a-42bf-b976-5d4c9cfc696f",
+        "firstName": "Mikhail",
+        "lastName": "Lyashenko",
+        "createdDateUTC": "4/11/2026 4:25:40 AM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "I",
+        "entryDateTimeUtc": "4/11/2026 1:40:00 AM",
+        "userid": "84fd8541-8362-4fea-85d2-41c81b0bed17",
+        "activityRecordBookID": "d0faecd9-8f0e-43d1-b018-95947e0e379b",
+        "activityId": "1d10661d-abf2-4264-9743-f255801e2334",
+        "activityName": "Miscellaneous (AE)",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "d0faecd9-8f0e-43d1-b018-95947e0e379b",
+                "variableName": "Date",
+                "variableValue": "11-Apr-2026 08:40::+07:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Start Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "d0faecd9-8f0e-43d1-b018-95947e0e379b",
+                "variableName": "MiscellaneousFreeText",
+                "variableValue": "OWS Bilgeguard 5/15ppm alarm and 3-way valve function tested. \nFound in order.",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Details  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "d0faecd9-8f0e-43d1-b018-95947e0e379b",
+                "variableName": "NameOfReceiverBarge",
+                "variableValue": null,
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Attachment (If Any) :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

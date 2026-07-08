@@ -1,0 +1,83 @@
+[
+    {
+        "id": "3e4a62f2-8e60-46ef-8b64-4d057ed5839b",
+        "shipName": "STOLT NORLAND",
+        "groupName": "LOADING",
+        "shipId": "27081197-882d-4e79-ab70-d831c7c7c18a",
+        "firstName": "DMITRII",
+        "lastName": "ALESHKOV",
+        "createdDateUTC": "3/10/2026 2:36:02 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "A",
+        "entryDateTimeUtc": "3/10/2026 12:30:00 PM",
+        "userid": "2c80241a-143e-424f-9c05-0e2d528dee11",
+        "activityRecordBookID": "3e4a62f2-8e60-46ef-8b64-4d057ed5839b",
+        "activityId": "3d64a412-5d8a-45b0-80ab-e9234472be0c",
+        "activityName": "Loading of Cargo",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "3e4a62f2-8e60-46ef-8b64-4d057ed5839b",
+                "variableName": "ChemicalName",
+                "variableValue": "Olefins (C13+, all isomers), Cat-Y",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Name Of Cargo and Category  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "3e4a62f2-8e60-46ef-8b64-4d057ed5839b",
+                "variableName": "DestinationTankName",
+                "variableValue": "NO.9 CARGO TK.(P)",
+                "sourceShipElementId": null,
+                "destinationShipElementId": "eb87426f-948a-4c1e-a547-40a0ed324819",
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Destination   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "3e4a62f2-8e60-46ef-8b64-4d057ed5839b",
+                "variableName": "Date",
+                "variableValue": "10-Mar-2026 07:30::-05:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Completion Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "3e4a62f2-8e60-46ef-8b64-4d057ed5839b",
+                "variableName": "PlaceNamePort",
+                "variableValue": "US HOU , Houston, City Dock 19",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Place or name of port  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "id": "f25526b2-7972-4ff7-907c-b9eb88ed938c",
+        "shipName": "STOLT OCELOT",
+        "groupName": "Miscellaneous",
+        "shipId": "4c47e8ee-9d8f-483c-a9c5-0cf111a2fc88",
+        "firstName": "Aleksandrs",
+        "lastName": "Romanenko",
+        "createdDateUTC": "4/11/2026 5:46:38 AM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "I",
+        "entryDateTimeUtc": "4/11/2026 5:46:00 AM",
+        "userid": "a33fc3b7-7862-4b23-aa3e-971b53879100",
+        "activityRecordBookID": "f25526b2-7972-4ff7-907c-b9eb88ed938c",
+        "activityId": "1d10661d-abf2-4264-9743-f255801e2334",
+        "activityName": "Miscellaneous (AE)",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "f25526b2-7972-4ff7-907c-b9eb88ed938c",
+                "variableName": "NameOfReceiverBarge",
+                "variableValue": null,
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Attachment (If Any) :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "f25526b2-7972-4ff7-907c-b9eb88ed938c",
+                "variableName": "Date",
+                "variableValue": "11-Apr-2026 04:46::-01:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Start Date & Time   :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            },
+            {
+                "id": "f25526b2-7972-4ff7-907c-b9eb88ed938c",
+                "variableName": "MiscellaneousFreeText",
+                "variableValue": "Oily Water separator 5 p.p.m alarm equipment and 3-way valve\nfunction tested in running mode. No remarks",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Details  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

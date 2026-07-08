@@ -1,0 +1,38 @@
+[
+    {
+        "id": "a3bec2be-e776-4987-a269-82ce421d62d2",
+        "shipName": "STOLT SKUA",
+        "groupName": "ADDITIONAL OPERATIONAL PROCEDURES",
+        "shipId": "59842711-7d5c-4768-86c8-d8a2fea37292",
+        "firstName": "Val Arvi",
+        "lastName": "Soriano",
+        "createdDateUTC": "5/19/2026 6:23:50 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "O",
+        "entryDateTimeUtc": "5/17/2026 6:23:00 PM",
+        "userid": "b38f37cc-d63d-48d8-bb83-e3089351956d",
+        "activityRecordBookID": "a3bec2be-e776-4987-a269-82ce421d62d2",
+        "activityId": "c8610224-51c8-4c6e-8459-f032a787e9cd",
+        "activityName": "MONTHLY SELF TEST",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "a3bec2be-e776-4987-a269-82ce421d62d2",
+                "variableName": "Date",
+                "variableValue": "17-May-2026 13:23::-05:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Date and time when monthly self test completed  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]

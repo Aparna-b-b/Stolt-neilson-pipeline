@@ -1,0 +1,38 @@
+[
+    {
+        "id": "e0bd94fb-0bd2-46e7-be21-3e2c50071ea8",
+        "shipName": "STOLT SYPRESS",
+        "groupName": "CONDITION OF ODMCS",
+        "shipId": "75366a86-66fa-4490-aa68-72a9cbe0b9a5",
+        "firstName": "Boris",
+        "lastName": "Goryunov",
+        "createdDateUTC": "5/4/2026 11:03:50 PM",
+        "alertReason": "",
+        "isMissedEntry": false,
+        "isWrongEntry": false,
+        "activityCode": "O",
+        "entryDateTimeUtc": "5/4/2026 11:03:00 PM",
+        "userid": "b2189ab0-ed83-44d4-be40-0a921da49fe5",
+        "activityRecordBookID": "e0bd94fb-0bd2-46e7-be21-3e2c50071ea8",
+        "activityId": "b0444fab-fb9f-4df7-a662-219cf82ec973",
+        "activityName": "MONTHLY TEST OF ODMCS",
+        "azureReportingDate": null,
+        "activityData": [
+            {
+                "id": "e0bd94fb-0bd2-46e7-be21-3e2c50071ea8",
+                "variableName": "Date",
+                "variableValue": "05-May-2026 11:03::+12:00",
+                "sourceShipElementId": null,
+                "destinationShipElementId": null,
+                "sourceStorageLocationId": null,
+                "destinationStorageLocationId": null,
+                "sourceTank": null,
+                "destinationTank": null,
+                "variableLabel": "Date and time when monthly self test completed  :",
+                "sourceStorage": null,
+                "destinationStorage": null,
+                "tankDetails": null
+            }
+        ]
+    }
+]
